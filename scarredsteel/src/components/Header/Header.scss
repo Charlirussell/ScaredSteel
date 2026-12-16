@@ -28,11 +28,23 @@
     }
   }
   
-  @media (min-width: 768px) {
-    .phone-number {
-      margin-top: 1.8em;
-      position: absolute;
-      left: 78%;
-      white-space: nowrap;
-    }
-  } 
+@media (max-width: 767px) {
+  .header-container {
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 15px;
+    padding: 10px 15px;
+  }
+
+  .home-logo {
+    width: 90px;
+    height: auto;
+  }
+
+  .phone-number {
+    margin-top: 0;
+    font-size: 1.2em;
+    white-space: nowrap;
+  }
+}
