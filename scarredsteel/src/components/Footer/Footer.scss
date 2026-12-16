@@ -35,7 +35,7 @@
       margin-bottom: 0.5em;
 
       a {
-        color: v.$light-green;
+        color: v.$light-teal;
         text-decoration: none;
 
         &:hover {
@@ -49,7 +49,7 @@
 .form-section {
   flex: 1;
   max-width: 30em;
-  background-color: v.$light-green;
+  background-color: v.$light-teal;
   padding: 1.5em;
   border-radius: 0.5em;
   margin-bottom: 3em;
@@ -72,12 +72,12 @@
       width: 100%;
       padding: 0.75em;
       border-radius: 0.25em;
-      border: 1px solid v.$dark-green;
+      border: 1px solid v.$dark-teal;
     }
   }
 
   .form-button {
-    background-color: v.$green;
+    background-color: v.$teal;
     color: v.$white;
     padding: 0.5em 1em;
     border: none;
@@ -86,8 +86,8 @@
     font-size: 1em;
 
     &:hover {
-      background-color: v.$dark-green;
-      color: v.$yellow;
+      background-color: v.$dark-teal;
+      color: v.$cyan;
     }
   }
 }
@@ -104,7 +104,7 @@
     margin: 0;
 
     a {
-      color: v.$light-green;
+      color: v.$light-teal;
       text-decoration: none;
       
       &:hover {

@@ -10,6 +10,7 @@ import Fabrication from '../Fabrication/Fabrication';
 import Terms from '../Terms/Terms';
 import Privacy from '../Privacy/Privacy';
 import Cookies from '../Cookies/Cookies';
+import Railings from '../Railings/Railings';
 
 
 import './App.scss';
@@ -25,6 +26,7 @@ const App = () => {
         <Route path="/metalworks" element={<Metalwork />}/>
         <Route path="/restoration" element={<Restoration />}/>
         <Route path="/fabrication" element={<Fabrication />}/>
+        <Route path= "/railings" element={<Railings />} />
         <Route path="/terms" element={<Terms />}/>
         <Route path="/privacy" element={<Privacy />}/>
         <Route path="/cookies" element={<Cookies />}/>

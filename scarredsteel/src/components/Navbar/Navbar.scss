@@ -14,18 +14,18 @@
 
   .menu {
     padding: 0.5em;
-    color: v.$green;
+    color: v.$teal;
     position: relative;
     transition: color 0.3s ease;
 
     &--active {
-      color: v.$red;
+      color: v.$silver;
       font-size: larger;
       text-transform: capitalize;
     }
 
     &:hover {
-      color: v.$red;
+      color: v.$silver;
     }
 
     &::after {
@@ -35,7 +35,7 @@
       bottom: -3px;
       width: 0;
       height: 2px;
-      background-color: v.$red;
+      background-color: v.$silver;
       transition: width 0.5s ease;
       transform-origin: bottom center;
     }
@@ -65,7 +65,7 @@
       width: 100%;
       text-align: right;
       padding: 1em;
-      color: v.$green;
+      color: v.$teal;
     }
   }
 }

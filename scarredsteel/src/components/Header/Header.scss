@@ -14,17 +14,17 @@
   }
   
   .home-logo {
-    width: 80%;
-    height: 80%;
+    width: 10%;
+    height: 10%;
   }
   
   .phone-number {
     margin-top: -0.5em;
-    color: v.$red;
+    color: v.$silver;
     font-family: v.$headings;
     font-size: 1.6em;
     &:hover {
-      color: v.$yellow;
+      color: v.$cyan;
     }
   }
   

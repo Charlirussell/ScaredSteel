@@ -1,4 +1,4 @@
-import textLogo from '../../assets/logos/text-logo.png';
+import newLogo from '../../assets/logos/new-logo.png';
 import './Header.scss';
 
 const Header = () => {
@@ -6,7 +6,7 @@ const Header = () => {
         <header>
             <div className='header-container'>
                 <div className='home-logo'>
-                    <img src={textLogo} alt="logo-1" />
+                    <img src={newLogo} alt="logo-1" />
                 </div>
                 <a href="tel:07781162102" className='phone-number'>07781 162102</a>
             </div>
