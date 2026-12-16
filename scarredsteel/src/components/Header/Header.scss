@@ -28,7 +28,18 @@
     }
   }
   
-@media (max-width: 767px) {
+  @media (min-width: 768px) {
+    .phone-number {
+      margin-top: 1.8em;
+      position: absolute;
+      left: 78%;
+      white-space: nowrap;
+    }
+  } 
+  
+ /* Mobile */
+
+  @media (max-width: 767px) {
   .header-container {
     flex-direction: row;
     align-items: center;
